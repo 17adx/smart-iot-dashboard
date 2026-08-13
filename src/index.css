@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    /* الثيم الفاتح */
+    --light-bg: #F8F9FA;
+    --light-card: #E9ECEF;
+    --light-border: #DEE2E6;
+    --light-input-border: #CED4DA;
+    --light-muted: #ADB5BD;
+    --light-secondary: #6C757D;
+    --light-text: #495057;
+    --light-heading: #343A40;
+    --light-primary: #212529;
+  }
+
+  .dark {
+    /* الثيم الداكن الجديد */
+    --dark-bg: #061826;
+    --dark-card: #0D1D2A;
+    --dark-surface: #13222D;
+    --dark-border: #1F2B33;
+    --dark-muted: #324D4E;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* الثيم الفاتح */
+::-webkit-scrollbar-thumb {
+  background: #DEE2E6;
+  border-radius: 9999px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #CED4DA;
+}
+
+/* الثيم الداكن */
+.dark ::-webkit-scrollbar-thumb {
+  background: #1F2B33;
+  border-radius: 9999px;
+  transition: background 0.3s ease;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #324D4E;
+}
